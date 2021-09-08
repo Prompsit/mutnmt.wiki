@@ -1,11 +1,4 @@
-# MutNMT
-
-The web application is called MutNMT. Mut is the name of an ancient Egyptian mother
-goddess "believed by her followers to be the mother of everything in the world". The logo of
-MutNMT is an image of goddess Mut in a modern light blue color (blue is usually associated
-with technology) and with the name of the tool next to it:
-
-<img alt="MutNMT Logo" src="https://github.com/Prompsit/mutnmt/raw/master/wiki/logo.png" width=300 />
+# MutNMT from scratch
 
 The landing page to the tool invites people with no technical knowledge of neural machine
 translation to use it and sums up some of the features of the tool, the project it is related to and
