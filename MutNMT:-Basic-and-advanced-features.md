@@ -1,6 +1,6 @@
 # MutNMT from scratch
 
-The landing page to the tool invites people with no technical knowledge of neural machine
+The landing page of MutNMT invites people with no technical knowledge of neural machine
 translation to use it and sums up some of the features of the tool, the project it is related to and
 what further supporting materials we recommend. It also has a link to the code on Github,
 acknowledgement to JoeyNMT, a link to MultiTraiNMT project website and a Log in button:
