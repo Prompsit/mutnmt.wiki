@@ -67,7 +67,7 @@ As a final step, users will be able to evaluate the output of machine tranlation
 
 <img alt="MutNMT Evaluate section" src="https://github.com/Prompsit/mutnmt/raw/master/wiki/evaluate.png" width=600 />
 
-## Basic features
+## Advanced features
 
 Some advanced features were also developed for Expert and Admin users. These allow the usage of storage in the server (Data uploads) and computational power based on expensive GPUs that are needed in order to Train an engine. Besides this, Admin is allowed to see and manage users, processes and monitor server usage.
 
